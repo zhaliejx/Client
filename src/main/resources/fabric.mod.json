@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "aevyx",
+  "version": "${version}",
+  "name": "Aevyx Client",
+  "description": "Premium PvP client for Minecraft 1.21.1 — FPS optimized, competitive, and fully legitimate.",
+  "authors": ["Aevyx"],
+  "contact": {
+    "homepage": "https://aevyx.net",
+    "issues": "https://aevyx.net/issues"
+  },
+  "license": "LGPL-3.0-only",
+  "icon": "assets/aevyx/textures/gui/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["net.aevyx.client.AevyxClient"]
+  },
+  "mixins": ["aevyx.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.1",
+    "java": ">=21"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "package": "net.aevyx.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MixinGameRenderer",
+    "MixinKeyboard",
+    "MixinMouseHandler",
+    "MixinClientPlayerEntity",
+    "MixinInGameHud",
+    "MixinWorldRenderer",
+    "MixinEntityRenderer",
+    "MixinTitleScreen",
+    "MixinGameOptions",
+    "MixinParticleManager",
+    "MixinChunkRebuildTask"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
